@@ -27,7 +27,7 @@ These systems center local files, wiki pages, vaults, or self-hosted brain opera
 | [Hermes Agent + Obsidian + Honcho](hermes-obsidian-honcho.md) | Local-first second brain with agent memory and email (multi-component stack) | Core, hands-on researched |
 | [Obsidian/Logseq + AI bridge](obsidian-logseq.md) | Local-first PKM source of truth | Core |
 | [Pad](pad.md) | Self-hosted, agent-operated project and context workspace | Core |
-| [Knovum](knovum.md) | Local-first workspace where sources, notes, and cited answers sit together | Core |
+| [Knovum](knovum.md) | Local-first AI knowledge workspace — connect what you know, create what's next | Core |
 
 ## Agent Memory Layers
 

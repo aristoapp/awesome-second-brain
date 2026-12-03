@@ -8,17 +8,17 @@
 - Open source: Yes (MIT)
 - Deployment: Desktop app for macOS 14+ (Apple Silicon and Intel) and Windows 10 version 2004+ (x64). No server component and no hosted cloud; the library lives in local application data.
 - Primary users: Researchers, students, and people working from a pile of mixed material — interview recordings, PDFs, clippings, notes
-- Best second-brain role: Local-first research workspace where the sources, the notes on them, and cited answers stay in one place
+- Best second-brain role: Local-first AI knowledge workspace — connect what you know, create what's next; the sources, the connections, the cited answers, and the finished work stay in one place
 - Last reviewed: 2026-12-03
 - Reviewed evidence: Public repo `README.md`, `docs/analytics.md`, and release notes. This profile is written by the project's maintainer, so read it as a first-party description.
 
 ## One-line Summary
 
-Knovum is a local-first desktop workspace where notes, PDFs, saved webpages, recordings and video are kept together, and answers about that material cite the page, paragraph or timestamp they were taken from.
+Knovum is a local-first AI knowledge workspace: notes, PDFs, saved webpages, recordings and video come together in one space, so you can connect what you know, go deeper with AI, and turn that knowledge into cited answers and finished work.
 
 ## Second-Brain Fit
 
-Knovum's angle is that the sources themselves live in the brain. Audio and video included: you paste a link, drop a PDF, record a meeting, and the material is stored, transcribed and indexed locally rather than referenced from somewhere else. On the canvas you arrange it into sections and optionally promote parts of it into claims, evidence, questions and decisions linked by relationships such as supports, contradicts, or answers — structure you can use as much or as little as the work needs.
+Knovum's angle is the whole arc — collect, connect, explore with AI, create — with the sources themselves living in the brain. Audio and video included: you paste a link, drop a PDF, record a meeting, and the material is stored, transcribed and indexed locally rather than referenced from somewhere else. On the canvas you arrange it into sections and optionally promote parts of it into claims, evidence, questions and decisions linked by relationships such as supports, contradicts, or answers — structure you can use as much or as little as the work needs. The payoff is what you make from it: the same material turns into a document, an image, a subtitled video or a voiceover that records what it was built from.
 
 What that buys is a checkable answer. A citation carries a location: a PDF page opens in the built-in reader with the passage highlighted, a recording citation seeks to that moment, a note citation lands on the heading. Citations also carry the source revision they quote, so when you edit the source the citation is marked detached instead of quietly pointing at text that has moved. That is the failure mode most note-app-with-AI-chat setups hide, and for a second brain it matters more than answer fluency. Generated work — a document, an image, a subtitled video, a voiceover — records the inputs and revisions it came from, so output stays traceable back to the material.
 
